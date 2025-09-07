@@ -35,11 +35,11 @@ if a + b + c == 180 {
  Напишите программу, которая принимает дату (год, месяц, день) и определяет день недели.
 
  Можно использовать готовые методы для работы с датами.*/
-
-var year: Int = 2020
-var month: Int = 12
-var day: Int = 25
-
+let calendar = Calendar.current
+var dateComponents = DateComponents()
+dateComponents.year = 2020
+dateComponents.month = 11
+dateComponents.day = 11
 
 
 /* Проверка палиндрома
@@ -50,7 +50,16 @@ var day: Int = 25
 
  Например, "radar" — палиндром. */
 
-let string: String = ""
+let string: String = "radar"
+let reservedString = String(string.reversed())
+
+if string == reservedString {
+    print( "Это палиндром")
+}else if string != reservedString {
+    print( "Это не палиндром")
+}else {
+    
+}
 
 
 
@@ -58,9 +67,25 @@ let string: String = ""
 
  Напишите программу, которая принимает три числа и выводит максимальное из них.
 
- Не используйте готовый метод .max().
+ Не используйте готовый метод .max().*/
+  
+var number1: Int = 4
+var number2: Int = 5
+var number3: Int = 6
 
- Конвертер валют
+if number1 > number2 && number1 > number3 {
+    var maximum = number1
+    print("Максимальное число \(number1)")
+}else if number2 > number1 && number2 > number3 {
+    var maximum = number2
+    print("Максимальное число \(number2)")
+}else if number3 > number2 && number3 > number1{
+    var maximum = number3
+    print ("Максимальное число \(number3)")
+}else{
+}
+
+ /*Конвертер валют
 
  Напишите программу, которая конвертирует сумму из одной валюты в другую:
 
@@ -71,4 +96,20 @@ let string: String = ""
  Запрашивает целевую валюту.
 
  Выводит результат конвертации.*/
+
+var rub: Double = 100.0
+var usd: Double = 0.012
+var eur: Double = 0.010
+
+if rub > 0 {
+    rub = rub * usd
+    print ("Сумма в долларах единицах: \(rub)")
+}
+if rub > 0 {
+    rub = rub * eur
+    print ("Сумма в евро единицах: \(rub)")
+}else {
+    print("Введите корректную сумму")
+}
+
 

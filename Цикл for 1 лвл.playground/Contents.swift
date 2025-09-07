@@ -6,8 +6,8 @@ import UIKit
 
 Напишите программу, которая принимает число N и выводит все числа от 1 до N.*/
 
-var N = 5
-for a in 1...N {
+var n = 5
+for a in 1...n {
     print(a)
 }
 
@@ -28,11 +28,14 @@ for i in 1...number {
 
 Напишите программу, которая вычисляет факториал числа N (например, 5! = 5 * 4 * 3 * 2 * 1 = 120).*/
 
-var factorial: Int = 2
-for i in 1...5 {
+var factorial: Int = 1
+var number1: Int = 5
+
+for i in 1...number1 {
     factorial *= i
-    print(factorial)
 }
+
+print("Факториал \(number1) равен \(factorial)")
 
 
 /*Четные числа
